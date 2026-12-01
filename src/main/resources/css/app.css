@@ -1,0 +1,376 @@
+/* =====================================================================
+   Veterinaria - Estilos (Windows, fuente Segoe UI)
+   Paleta: azul marino (menu), verde azulado (acento), grises claros
+   ===================================================================== */
+
+.root {
+    -color-menu: #0f172a;
+    -color-menu-hover: #1e293b;
+    -color-acento: #0d9488;
+    -color-acento-oscuro: #0f766e;
+    -color-texto: #0f172a;
+    -color-texto-suave: #64748b;
+    -color-borde: #e2e8f0;
+    -color-fondo: #f1f5f9;
+    -color-programada: #2563eb;
+    -color-atendiendo: #d97706;
+    -color-completada: #16a34a;
+    -color-cancelada: #dc2626;
+}
+
+.raiz {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -color-fondo;
+}
+
+/* ============================ Botones ============================ */
+.button {
+    -fx-background-color: -color-acento;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-padding: 7 14 7 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: -color-acento-oscuro;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.button-secundario {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: -color-texto;
+}
+
+.button-secundario:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+.button-peligro {
+    -fx-background-color: -color-cancelada;
+}
+
+.button-peligro:hover {
+    -fx-background-color: #b91c1c;
+}
+
+.button-exito {
+    -fx-background-color: -color-completada;
+}
+
+.button-exito:hover {
+    -fx-background-color: #15803d;
+}
+
+.button-atender {
+    -fx-background-color: -color-atendiendo;
+}
+
+.button-atender:hover {
+    -fx-background-color: #b45309;
+}
+
+.button-grande {
+    -fx-font-size: 14px;
+    -fx-padding: 10 16 10 16;
+}
+
+/* ============================ Campos ============================ */
+.text-field, .password-field, .combo-box, .date-picker, .spinner, .list-view {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-focus-color: -color-acento;
+    -fx-faint-focus-color: transparent;
+}
+
+.etiqueta-campo {
+    -fx-text-fill: -color-texto-suave;
+    -fx-font-size: 12px;
+}
+
+/* ============================ Mensajes ============================ */
+.mensaje {
+    -fx-font-weight: bold;
+}
+
+.mensaje-ok {
+    -fx-text-fill: -color-completada;
+}
+
+.mensaje-error {
+    -fx-text-fill: -color-cancelada;
+}
+
+.texto-ayuda {
+    -fx-text-fill: -color-texto-suave;
+    -fx-font-size: 12px;
+}
+
+/* ===================== Pantalla de acceso ===================== */
+.marca-panel {
+    -fx-background-color: linear-gradient(to bottom, #0f172a, #134e4a);
+}
+
+.marca-icono {
+    -fx-background-color: -color-acento;
+    -fx-background-radius: 10;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 14 10 14;
+}
+
+.marca-titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.marca-texto {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 14px;
+}
+
+.acceso-contenido {
+    -fx-background-color: white;
+}
+
+.acceso-titulo {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-texto;
+}
+
+.acceso-subtitulo {
+    -fx-text-fill: -color-texto-suave;
+    -fx-padding: 0 0 6 0;
+}
+
+.seccion-formulario {
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-acento-oscuro;
+    -fx-padding: 8 0 0 0;
+}
+
+.hyperlink {
+    -fx-text-fill: -color-acento-oscuro;
+    -fx-border-color: transparent;
+}
+
+/* -fx-background tambien decide el color del texto (etiquetas, casillas):
+   debe ser un color claro real para que el texto salga oscuro. */
+.scroll-transparente, .scroll-transparente > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: white;
+}
+
+.check-box {
+    -fx-text-fill: -color-texto;
+}
+
+/* ========================= Menu lateral ========================= */
+.menu-lateral {
+    -fx-background-color: -color-menu;
+}
+
+.menu-marca {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 12 6;
+}
+
+.menu-usuario {
+    -fx-background-color: -color-menu-hover;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+.menu-rol {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 11px;
+}
+
+.menu-doctor {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.menu-grupo {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 16 0 4 6;
+}
+
+.menu-boton {
+    -fx-background-color: transparent;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 14px;
+    -fx-padding: 9 12 9 12;
+    -fx-background-radius: 6;
+}
+
+.menu-boton:hover {
+    -fx-background-color: -color-menu-hover;
+    -fx-text-fill: white;
+}
+
+.menu-boton-activo, .menu-boton-activo:hover {
+    -fx-background-color: -color-acento;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.menu-salir {
+    -fx-background-color: transparent;
+    -fx-border-color: #334155;
+    -fx-border-radius: 6;
+    -fx-text-fill: #cbd5e1;
+}
+
+.menu-salir:hover {
+    -fx-background-color: -color-cancelada;
+    -fx-border-color: -color-cancelada;
+    -fx-text-fill: white;
+}
+
+/* ======================== Area de contenido ======================== */
+.area-contenido {
+    -fx-background-color: -color-fondo;
+}
+
+.encabezado-titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-texto;
+}
+
+.encabezado-subtitulo {
+    -fx-text-fill: -color-texto-suave;
+}
+
+.tarjeta-panel {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 10;
+}
+
+.tarjeta-encabezado {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-texto;
+}
+
+.titulo-formulario {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-texto;
+}
+
+.titulo-seccion {
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-texto;
+}
+
+.barra-estado {
+    -fx-padding: 5 14 5 14;
+    -fx-background-color: white;
+    -fx-border-color: -color-borde transparent transparent transparent;
+    -fx-text-fill: -color-texto-suave;
+    -fx-font-size: 12px;
+}
+
+/* ============================ Tablas ============================ */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-selection-bar: -color-acento;
+    -fx-selection-bar-non-focused: #5eead4;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f8fafc;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent -color-borde transparent;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-texto-suave;
+}
+
+.table-row-cell {
+    -fx-cell-size: 32px;
+}
+
+/* Filas de citas segun su estado */
+.table-row-cell.fila-atendiendo {
+    -fx-control-inner-background: #fef3c7;
+    -fx-control-inner-background-alt: #fef3c7;
+}
+
+.table-row-cell.fila-completada {
+    -fx-control-inner-background: #f0fdf4;
+    -fx-control-inner-background-alt: #f0fdf4;
+}
+
+.table-row-cell.fila-cancelada {
+    -fx-control-inner-background: #fef2f2;
+    -fx-control-inner-background-alt: #fef2f2;
+}
+
+/* ========================= Estadisticas ========================= */
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: -color-borde;
+    -fx-border-radius: 8;
+    -fx-border-width: 0 0 0 5;
+}
+
+.tarjeta-titulo {
+    -fx-text-fill: -color-texto-suave;
+}
+
+.tarjeta-valor {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-texto;
+}
+
+.tarjeta-total      { -fx-border-color: -color-texto; }
+.tarjeta-programada { -fx-border-color: -color-programada; }
+.tarjeta-atendiendo { -fx-border-color: -color-atendiendo; }
+.tarjeta-completada { -fx-border-color: -color-completada; }
+.tarjeta-cancelada  { -fx-border-color: -color-cancelada; }
+
+.chart {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+/* Colores por estado: 0 Programadas, 1 Atendiendo, 2 Completadas, 3 Canceladas */
+.default-color0.chart-bar { -fx-bar-fill: #2563eb; }
+.default-color1.chart-bar { -fx-bar-fill: #d97706; }
+.default-color2.chart-bar { -fx-bar-fill: #16a34a; }
+.default-color3.chart-bar { -fx-bar-fill: #dc2626; }
+
+.default-color0.chart-pie, .default-color0.pie-legend-symbol { -fx-pie-color: #2563eb; -fx-background-color: #2563eb; }
+.default-color1.chart-pie, .default-color1.pie-legend-symbol { -fx-pie-color: #d97706; -fx-background-color: #d97706; }
+.default-color2.chart-pie, .default-color2.pie-legend-symbol { -fx-pie-color: #16a34a; -fx-background-color: #16a34a; }
+.default-color3.chart-pie, .default-color3.pie-legend-symbol { -fx-pie-color: #dc2626; -fx-background-color: #dc2626; }
